@@ -131,8 +131,63 @@ me = DataAnalyst()
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+<table border="0">
+<tr>
+<td width="68%" valign="top">
 
+### 📦 Supply Chain & Inventory Analytics | Power BI
+
+An end-to-end supply chain analytics project using the DataCo SMART SUPPLY CHAIN dataset to analyze sales, profitability, customer behaviour, product performance, and delivery efficiency.
+
+**Key Features**
+- Executive sales and profitability overview.
+- Product and category performance analysis.
+- Customer segmentation and purchasing behaviour.
+- Delivery and logistics performance.
+- Regional sales and profitability analysis.
+- Business KPIs and actionable recommendations.
+
+**Key Findings**
+- Total Sales: 36.78M
+- Total Profit: 3.97M
+- Total Orders: 65,752
+- Profit Margin: 10.78%
+- Late Delivery Rate: 54.83%
+
+**Technologies:** MySQL · SQL · Power BI · DAX · Power Query
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+
+<td width="32%" align="center" valign="middle">
+
+<a href="https://github.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/blob/main/Screenshots/1_Executive_Overview.png">
+  <img src="https://raw.githubusercontent.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/main/Screenshots/1_Executive_Overview.png" width="250" alt="Supply Chain Executive Overview"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/blob/main/Screenshots/5_Delivery_and_Logistics.png">
+  <img src="https://raw.githubusercontent.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/main/Screenshots/5_Delivery_and_Logistics.png" width="250" alt="Delivery and Logistics Dashboard"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+---
 <table border="0">
 <tr>
 <td width="68%" valign="top">
