@@ -55,7 +55,7 @@ A closer look at my projects, technical skills, professional journey, and work i
 
 **[ogeshrupareliya.netlify.app](https://ogeshrupareliya.netlify.app/)**
 
-*Turning Data into Insights.*
+*Turning data into insights. Turning insights into decisions.*
 
 </div>
 
