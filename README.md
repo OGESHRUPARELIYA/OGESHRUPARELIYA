@@ -53,8 +53,6 @@ A closer look at my projects, technical skills, professional journey, and work i
   <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-000000?style=for-the-badge&logo=netlify&logoColor=white"/>
 </a>
 
-<br><br>
-
 **[ogeshrupareliya.netlify.app](https://ogeshrupareliya.netlify.app/)**
 
 *Turning Data into Insights.*
