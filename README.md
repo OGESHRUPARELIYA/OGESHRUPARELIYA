@@ -136,7 +136,7 @@ me = DataAnalyst()
 <tr>
 <td width="68%" valign="top">
 
-### 📦 Supply Chain & Inventory Analytics | Power BI
+### 📦 Supply Chain & Inventory Analytics 
 
 An end-to-end supply chain analytics project using the DataCo SMART SUPPLY CHAIN dataset to analyze sales, profitability, customer behaviour, product performance, and delivery efficiency.
 
@@ -192,7 +192,7 @@ An end-to-end supply chain analytics project using the DataCo SMART SUPPLY CHAIN
 <tr>
 <td width="68%" valign="top">
 
-### 📊 HR Analytics Dashboard | Power BI
+### 📊 HR Analytics Dashboard
 
 An interactive HR analytics dashboard designed to analyze employee attendance, work-from-home patterns, and leave utilization.
 
