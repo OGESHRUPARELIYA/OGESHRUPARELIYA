@@ -177,8 +177,8 @@ An end-to-end supply chain analytics project using the DataCo SMART SUPPLY CHAIN
 
 <br><br>
 
-<a href="https://github.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/blob/main/Screenshots/5_Delivery_and_Logistics.png">
-  <img src="https://raw.githubusercontent.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/main/Screenshots/5_Delivery_and_Logistics.png" width="250" alt="Delivery and Logistics Dashboard"/>
+<a href="https://github.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/blob/main/Screenshots/2_Sales_&_Profit.png">
+  <img src="https://raw.githubusercontent.com/OGESHRUPARELIYA/Supply-Chain-and-Inventory-Analytics/main/Screenshots/2_Sales-&-Profit.png" width="250" alt="Sales and Profit Dashboard"/>
 </a>
 
 </td>
